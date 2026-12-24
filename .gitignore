@@ -1,0 +1,5 @@
+*.csv
+*.zip
+*.npy
+.ipynb_checkpoints/
+.env
