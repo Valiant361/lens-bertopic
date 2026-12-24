@@ -20,3 +20,8 @@ Under development.
 
 ## License
 MIT
+
+## Roadmap
+- Stratified sampling for large patent datasets
+- Batch topic assignment for millions of patents
+- Representativeness and stability checks
